@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for ParcelPin, the delivery address book app.">
+  <title>Privacy Policy | ParcelPin</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1426;--surface:#1f2937;--text:#f8fafc;--muted:#a8b4c7;--orange:#ff6b2e;--line:#344155;--link:#ff946b}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    header{background:#121e32;border-bottom:1px solid var(--line);padding:28px 20px}.wrap{max-width:900px;margin:0 auto;padding:0 20px}.brand{display:flex;align-items:center;gap:13px}
+    .mark{width:46px;height:46px;border-radius:13px;background:var(--orange);display:grid;place-items:center;color:#111827;font-size:25px;font-weight:900}
+    h1{font-size:clamp(27px,5vw,38px);line-height:1.2;margin:0}.subtitle{margin:5px 0 0;color:var(--muted)}main{padding:34px 0 64px}.meta{color:var(--muted);font-size:14px;margin:0 0 28px}
+    section{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:16px 0}h2{font-size:20px;margin:0 0 10px;color:#fff}
+    p{margin:8px 0}ul{margin:8px 0;padding-left:23px}li{padding:3px 0}a{color:var(--link);overflow-wrap:anywhere}
+    .notice{border-left:4px solid var(--orange);padding:12px 16px;background:#182438;border-radius:8px;color:#dbe4f0}footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);font-size:14px}
+    @media(max-width:560px){section{padding:18px}.wrap{padding:0 15px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap brand"><div class="mark" aria-hidden="true">P</div><div><h1>Privacy Policy</h1><p class="subtitle">ParcelPin — Delivery Address Book</p></div></div></header>
+<main class="wrap">
+  <p class="meta">Last updated: November 29, 2026</p>
+  <p>This Privacy Policy explains how ParcelPin ("ParcelPin", "we", "us", or "our") collects, uses, stores, and shares information when delivery personnel use the ParcelPin mobile application (the "App").</p>
+  <p class="notice"><strong>Before publication:</strong> Replace <strong>Chintan Savsani</strong> with the actual developer or publisher name shown in your Google Play listing. The privacy contact email has been set to <strong>dhairya.codecare@gmail.com</strong>; make sure this inbox is monitored for privacy and account-deletion requests.</p>
+
+  <section><h2>1. Information We Collect</h2>
+    <p><strong>Delivery-person account and profile information:</strong> When a delivery person creates or uses a ParcelPin account, the App uses an email address and password for sign-in through Firebase Email/Password Authentication. The App may also collect profile details entered during registration, such as the delivery person's name, mobile number (if requested by the profile form), village or town, and PIN code. Mobile-number OTP is not used as the App's sign-in method. Password credentials are handled by Firebase Authentication and are not intended to be stored in ParcelPin customer or profile documents in Cloud Firestore.</p>
+    <p><strong>Saved customer information:</strong> When a delivery person adds a delivery customer, the App may store the customer's name, phone number, full address, village or town, PIN code, landmark, and delivery remarks entered by the delivery person.</p>
+    <p><strong>Location information:</strong> If the delivery person chooses the “Get Current Location” feature and grants location permission, the App accesses the device's current location to obtain latitude and longitude. Those coordinates may be saved with the relevant customer record to help the delivery person find that address again. The App is designed to capture location only after the user initiates this feature; it is not designed for continuous background location tracking.</p>
+    <p><strong>Authentication and service information:</strong> Firebase Authentication processes information needed to authenticate the delivery person's email/password account. Cloud Firestore stores account-profile and customer address-book information. Firebase and other service providers may also process technical, network, security, and diagnostic information as described in their own documentation and terms.</p>
+  </section>
+
+  <section><h2>2. How We Use Information</h2>
+    <ul>
+      <li>To create and manage delivery-person accounts and authenticate users through email and password.</li>
+      <li>To save, display, update, and search customer delivery details.</li>
+      <li>To save customer location coordinates when the delivery person requests location capture.</li>
+      <li>To open navigation to saved coordinates in Google Maps or another compatible mapping application when the user chooses the map/navigation action.</li>
+      <li>To maintain, secure, troubleshoot, and improve the App and respond to support requests.</li>
+    </ul>
+  </section>
+
+  <section><h2>3. Storage and Service Providers</h2>
+    <p>ParcelPin uses Google Firebase services, including Firebase Authentication with the Email/Password sign-in method and Cloud Firestore for account-profile and customer address-book information. These services are provided by Google and process information to provide the App's functionality.</p>
+    <p>When a user chooses to navigate to a saved location, the App may pass the destination coordinates to Google Maps or the mapping application selected on the device. That service processes information under its own privacy policy and terms.</p>
+    <p>We do not sell personal information. We do not permit third parties to use customer address-book information for their own advertising purposes. We may disclose information if required by law, legal process, or to protect the rights, safety, and security of users and the App.</p>
+  </section>
+
+  <section><h2>4. Access and Security</h2>
+    <p>We use Firebase security features and appropriate technical and organizational measures intended to protect information against unauthorized access, alteration, disclosure, or destruction. Information is transmitted using the security protections provided by the services used by the App. No method of electronic storage or transmission is completely secure.</p>
+    <p>Customer address-book information is intended to be associated with the delivery person's account. Access restrictions depend on correctly configured and deployed Firebase Authentication and Firestore Security Rules. We must maintain those rules to prevent unauthorized or cross-account access.</p>
+  </section>
+
+  <section><h2>5. Data Retention and Deletion</h2>
+    <p>We retain account and customer information while the account remains active and as needed to provide the App. A delivery person may request deletion of their account and associated information through the account-deletion option in the App (when available) or through our external account-deletion request page at <a href="delete-account.html">Delete a ParcelPin Account</a>.</p>
+    <p>After verifying a request, we will delete the account and associated customer records from active systems, except where retention is required by law or necessary to resolve disputes, enforce agreements, or protect security. Residual copies may remain temporarily in service-provider backups until those backups are rotated or deleted under the provider's retention processes.</p>
+    <p>Deleting the delivery-person account may also remove the customer address-book records stored under that account. Please export or otherwise record any information you are legally entitled to retain before requesting deletion.</p>
+  </section>
+
+  <section><h2>6. Your Choices and Permissions</h2>
+    <ul>
+      <li>You can choose whether to grant location permission. Without it, the App may not be able to capture current GPS coordinates.</li>
+      <li>You can edit or delete saved customer records using the relevant App controls, where available.</li>
+      <li>You can request deletion of your account and associated data using the process described above.</li>
+    </ul>
+  </section>
+
+  <section><h2>7. Children's Privacy</h2>
+    <p>ParcelPin is a work-oriented delivery address-book tool and is not designed for children. We do not knowingly collect personal information from children. If you believe a child has provided information to us, contact us so we can review and take appropriate action.</p>
+  </section>
+
+  <section><h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy when the App's features, data practices, or legal requirements change. We will update the “Last updated” date on this page. Material changes may also be communicated through the App or another appropriate channel.</p>
+  </section>
+
+  <section><h2>9. Contact Us</h2>
+    <p><strong>App:</strong> ParcelPin — Delivery Address Book</p>
+    <p><strong>Developer / Publisher:</strong> Chintan Savsani</p>
+    <p><strong>Privacy contact:</strong> <a href="mailto:dhairya.codecare@gmail.com">dhairya.codecare@gmail.com</a></p>
+    <p>For privacy questions, data-access requests, or account-deletion assistance, contact us using the email address above.</p>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 ParcelPin. All rights reserved.</div></footer>
+</body>
+</html>
